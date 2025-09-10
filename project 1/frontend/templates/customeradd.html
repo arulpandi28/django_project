@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-6 col-md-8">
+
+      <div class="card shadow-lg border-0 rounded-3">
+        <div class="card-header bg-primary text-white text-center">
+          <h3 class="mb-0">Add Customer</h3>
+        </div>
+
+        <div class="card-body p-4">
+          <!-- Back Button -->
+          <a href="/customer/customer/all/" class="btn btn-outline-secondary btn-sm mb-3">⬅ Back</a>
+
+          <!-- Form -->
+          <form action="" method="POST">
+            {% csrf_token %}
+
+            <!-- Django form will render with bootstrap classes -->
+            <div class="mb-3">
+              {{ customer_form.as_p }}
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-success w-100">➕ Add Customer</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,36 @@
+{% load static %}
+{% load bootstrap5 %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    {% bootstrap_css %}
+    {% bootstrap_javascript %}
+
+    <link rel="stylesheet" href="{% static 'css/customer.css' %}">
+    <style>
+        table,th,td{
+            border: 1px solid gray;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    {% include 'navbar.html' %}
+
+    {% block content%}
+
+
+    {% endblock %}
+
+    <script src="{% static 'js/test.js'%}"></script>
+
+    <footer>
+        arul.copyright@ 2013
+    </footer>
+</body>
+</html>
